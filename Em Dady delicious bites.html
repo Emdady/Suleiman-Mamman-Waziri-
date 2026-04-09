@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Em Dady Delicious bites</title>
+    <style>
+        /* General Styles */
+        body, h1, h2, h3, p, ul {
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* Header / Navigation */
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background-color: rgba(255, 99, 71, 0.9);
+            color: white;
+            padding: 15px 0;
+            text-align: center;
+            z-index: 1000;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 10px;
+        }
+        nav a {
+            font-weight: bold;
+            color: white;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            background: url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=1470&q=80') center/cover no-repeat;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            padding: 0 20px;
+        }
+        .hero h1 {
+            font-size: 60px;
+            text-shadow: 2px 2px 8px #000;
+        }
+        .hero p {
+            font-size: 24px;
+            margin-top: 10px;
+            text-shadow: 1px 1px 5px #000;
+        }
+
+        /* Sections */
+        section {
+            padding: 80px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+        #about {
+            background-color: #fff8f0;
+            border-radius: 10px;
+            padding: 50px 20px;
+        }
+
+        /* Menu */
+        #menu {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .menu-item {
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            background-color: white;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+        .menu-item:hover {
+            transform: scale(1.05);
+        }
+        .menu-item img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        .menu-item h3 {
+            margin: 10px 0;
+        }
+
+        /* Contact Form */
+        #contact form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        #contact input, #contact textarea {
+            padding: 10px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            font-size: 16px;
+        }
+        #contact button {
+            background-color: #ff6347;
+            color: white;
+            border: none;
+            padding: 15px;
+            font-size: 18px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        #contact button:hover {
+            background-color: #e5533d;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 50px;
+        }
+
+        /* Smooth scroll */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Spacing for fixed header */
+        .spacer {
+            height: 90px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h2>Em Dady Delicious Bites</h2>
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <h1>Em Dady Delicious Bites</h1>
+        <p>Fresh, tasty meals served with love!</p>
+    </div>
+    <div class="spacer"></div>
+
+    <section id="about">
+        <h2>About Us</h2>
+        <p>Welcome to Em Dady Delicious Bites, your cozy neighborhood restaurant. We serve fresh, flavorful dishes made with love. Whether you're in the mood for a hearty meal or a light snack, we've got you covered!</p>
+    </section>
+
+    <section id="menu">
+        <h2>Our Menu</h2>
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1606755962770-7c720a37f7fa?auto=format&fit=crop&w=800&q=80" alt="Pizza">
+            <h3>Margherita Pizza</h3>
+            <p>Classic pizza with fresh tomatoes, mozzarella, and basil. - $12</p>
+        </div>
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1604908177522-d94349e1f5a6?auto=format&fit=crop&w=800&q=80" alt="Salad">
+            <h3>Grilled Chicken Salad</h3>
+            <p>Fresh greens with grilled chicken, cherry tomatoes, and balsamic dressing. - $10</p>
+        </div>
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1617196033866-bb3efb007c1a?auto=format&fit=crop&w=800&q=80" alt="Chocolate Cake">
+            <h3>Chocolate Lava Cake</h3>
+            <p>Decadent chocolate cake with a gooey center. - $6</p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Em Dady Delicious Bites Restaurant. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
